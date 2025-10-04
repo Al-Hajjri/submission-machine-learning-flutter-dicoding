@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849104467137",
+    "project_id": "fir-ml-dicoding-9442e",
+    "storage_bucket": "fir-ml-dicoding-9442e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849104467137:android:28105476b642a5228e1040",
+        "android_client_info": {
+          "package_name": "com.dicoding.flutter.u758.submission"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtpQpWSCPVj2510fRbGZ5GO5x8gR4xsqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
